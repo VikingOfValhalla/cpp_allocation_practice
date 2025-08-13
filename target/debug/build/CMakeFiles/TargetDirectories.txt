@@ -1,0 +1,3 @@
+/home/vikingwsl/Developer/GitHub/cpp_projects/cpp_allocation_practice/target/debug/build/CMakeFiles/cpp_program_executable.dir
+/home/vikingwsl/Developer/GitHub/cpp_projects/cpp_allocation_practice/target/debug/build/CMakeFiles/edit_cache.dir
+/home/vikingwsl/Developer/GitHub/cpp_projects/cpp_allocation_practice/target/debug/build/CMakeFiles/rebuild_cache.dir
